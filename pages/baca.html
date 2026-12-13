@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruang Baca — Atlas Sehat</title>
+  <meta name="description" content="Ruang baca digital untuk mempelajari seluruh 11 bab e-book panduan lengkap diet sehat, fat loss, dan pemeliharaan berat badan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:opsz,wght@9..144,500..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lompat ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="../index.html">
+        <span>ATLAS SEHAT</span>
+        <span class="site-logo__edition">Edisi 2026</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="nav-utama"
+        aria-label="Buka menu navigasi"
+      >
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="nav-utama" data-nav-menu aria-label="Navigasi utama">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../index.html">Beranda</a></li>
+          <li><a class="site-nav__link" href="./jelajahi.html">Jelajahi Atlas</a></li>
+          <li><a class="site-nav__link" href="./baca.html" aria-current="page">Ruang Baca</a></li>
+          <li><a class="site-nav__link" href="./infografik.html">Infografik</a></li>
+          <li><a class="site-nav__link" href="./progres.html">Progres</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama" class="page-main">
+    <div class="container">
+      <section class="page-intro">
+        <span class="eyebrow">E-Book Edukasi • Versi Terpadu 2026</span>
+        <h1>Panduan Lengkap Diet Sehat, Fat Loss, &amp; Mempertahankan Berat Badan</h1>
+        <p class="page-intro__lead">
+          <strong>Untuk Pemula — Berbasis Prinsip Ilmiah &amp; Praktis.</strong>
+          <em>Ringkasan terpadu dari berbagai sumber edukasi gizi, fat loss, dan weight loss maintenance.</em>
+        </p>
+      </section>
+
+      <aside class="callout callout--caution" aria-label="Catatan edukasi">
+        <span class="callout__label">Catatan</span>
+        <p style="margin-bottom: 0;">
+          Materi ini bersifat edukasi umum untuk orang dewasa sehat. Tidak menggantikan saran dokter atau ahli gizi.
+        </p>
+      </aside>
+
+      <!-- Indikator Progres Bacaan -->
+      <section class="reading-progress-banner" aria-label="Progres membaca e-book">
+        <div class="reading-progress-banner__meta">
+          <span data-progress-count>0 / 11 bab selesai</span>
+          <span><span data-progress-percent>0%</span> &bull; <a href="./progres.html">Lihat ringkasan progres</a></span>
+        </div>
+        <div
+          class="progress-bar"
+          role="progressbar"
+          aria-label="Persentase bab selesai"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+          data-progress-bar
+        >
+          <div class="progress-bar__fill" data-progress-fill></div>
+        </div>
+      </section>
+
+      <div class="reading-layout">
+        <!-- Daftar Isi (Kiri di Desktop, Panel Lipat di Mobile) -->
+        <aside aria-label="Daftar isi e-book">
+          <details id="daftar-isi-panel" class="toc-panel">
+            <summary class="toc-panel__summary">Daftar Isi</summary>
+            <nav class="toc-nav" aria-label="Navigasi bab dan subbab">
+              <ul class="toc-list">
+                <li>
+                  <a class="toc-link" href="#bab-1">1. Pendahuluan: Memahami Diet &amp; Gaya Hidup Sehat</a>
+                  <ul class="toc-sublist">
+                    <li><a class="toc-sublink" href="#1-1-pengertian-diet">1.1 Pengertian Diet</a></li>
+                    <li><a class="toc-sublink" href="#1-2-pengertian-gaya-hidup-sehat">1.2 Pengertian Gaya Hidup Sehat</a></li>
+                    <li><a class="toc-sublink" href="#1-3-hubungan-pola-makan-dan-aktivitas-fisik">1.3 Hubungan Pola Makan dan Aktivitas Fisik</a></li>
+                    <li><a class="toc-sublink" href="#1-4-empat-prinsip-diet-sehat-who">1.4 Empat Prinsip Diet Sehat (WHO)</a></li>
+                    <li><a class="toc-sublink" href="#1-5-mengukur-status-berat-badan-imt">1.5 Mengukur Status Berat Badan (IMT)</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-2">2. Prinsip Dasar Fat Loss &amp; Diet Sehat</a>
+                  <ul class="toc-sublist">
+                    <li><a class="toc-sublink" href="#2-1-inti-ilmiah-fat-loss">2.1 Inti Ilmiah Fat Loss</a></li>
+                    <li><a class="toc-sublink" href="#2-2-prioritas-makronutrien">2.2 Prioritas Makronutrien</a></li>
+                    <li><a class="toc-sublink" href="#2-3-pedoman-isi-piringku-kemenkes">2.3 Pedoman Isi Piringku (Kemenkes)</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-3">3. Penyebab Kelebihan Berat Badan</a>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-4">4. Cara Diet yang Efektif &amp; Langkah Praktis</a>
+                  <ul class="toc-sublist">
+                    <li><a class="toc-sublink" href="#4-1-langkah-praktis-memulai">4.1 Langkah Praktis Memulai</a></li>
+                    <li><a class="toc-sublink" href="#4-2-target-realistis">4.2 Target Realistis</a></li>
+                    <li><a class="toc-sublink" href="#4-3-contoh-menu-sehari-inspirasi">4.3 Contoh Menu Sehari (Inspirasi)</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-5">5. Selain Pola Makan: Latihan, NEAT, Tidur &amp; Stres</a>
+                  <ul class="toc-sublist">
+                    <li><a class="toc-sublink" href="#5-1-latihan-kekuatan">5.1 Latihan Kekuatan</a></li>
+                    <li><a class="toc-sublink" href="#5-2-aktivitas-harian-neat-cardio">5.2 Aktivitas Harian (NEAT) &amp; Cardio</a></li>
+                    <li><a class="toc-sublink" href="#5-3-tidur-berkualitas">5.3 Tidur Berkualitas</a></li>
+                    <li><a class="toc-sublink" href="#5-4-manajemen-stres">5.4 Manajemen Stres</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-6">6. Tracking Progress yang Benar</a>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-7">7. Faktor Kegagalan Diet &amp; Kesalahan Umum</a>
+                  <ul class="toc-sublist">
+                    <li><a class="toc-sublink" href="#7-1-faktor-kegagalan">7.1 Faktor yang Berkaitan dengan Kegagalan</a></li>
+                    <li><a class="toc-sublink" href="#7-2-kesalahan-umum">7.2 Kesalahan Umum yang Harus Dihindari</a></li>
+                    <li><a class="toc-sublink" href="#7-3-data-penting">7.3 Data Penting</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-8">8. Mempertahankan Hasil (Weight Loss Maintenance)</a>
+                  <ul class="toc-sublist">
+                    <li><a class="toc-sublink" href="#8-1-apa-itu-weight-loss-maintenance">8.1 Apa itu Weight Loss Maintenance?</a></li>
+                    <li><a class="toc-sublink" href="#8-2-mengapa-berat-naik-kembali">8.2 Mengapa Berat Badan Bisa Naik Kembali?</a></li>
+                    <li><a class="toc-sublink" href="#8-3-strategi-praktis-pemeliharaan">8.3 Strategi Praktis Pemeliharaan</a></li>
+                    <li><a class="toc-sublink" href="#8-4-menghadapi-kemunduran">8.4 Menghadapi Kemunduran</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-9">9. Meal Planning &amp; Membaca Label Gizi</a>
+                  <ul class="toc-sublist">
+                    <li><a class="toc-sublink" href="#9-1-meal-planning-sederhana">9.1 Meal Planning Sederhana</a></li>
+                    <li><a class="toc-sublink" href="#9-2-contoh-meal-plan-7-hari">9.2 Contoh Meal Plan 7 Hari (Inspirasi)</a></li>
+                    <li><a class="toc-sublink" href="#9-3-cara-membaca-label-gizi">9.3 Cara Membaca Label Informasi Nilai Gizi</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-10">10. Mitos vs Fakta</a>
+                </li>
+                <li>
+                  <a class="toc-link" href="#bab-11">11. Rangkuman &amp; Rekomendasi</a>
+                  <ul class="toc-sublist">
+                    <li><a class="toc-sublink" href="#11-1-inti-yang-perlu-diingat">11.1 Inti yang Perlu Diingat</a></li>
+                    <li><a class="toc-sublink" href="#11-2-kapan-harus-berkonsultasi">11.2 Kapan Harus Berkonsultasi?</a></li>
+                    <li><a class="toc-sublink" href="#11-3-rekomendasi-buku-sumber">11.3 Rekomendasi Buku &amp; Sumber</a></li>
+                    <li><a class="toc-sublink" href="#11-4-penutup">11.4 Penutup</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="toc-link" href="#daftar-pustaka">Daftar Pustaka (Terpilih)</a>
+                </li>
+              </ul>
+            </nav>
+          </details>
+        </aside>
+
+        <!-- Konten Utama E-Book -->
+        <div class="reading-content">
+
+          <!-- BAB 1 -->
+          <article id="bab-1" class="chapter-section" aria-labelledby="judul-bab-1">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 01</span>
+              <h2 id="judul-bab-1">1. Pendahuluan: Memahami Diet &amp; Gaya Hidup Sehat</h2>
+            </header>
+
+            <h3 id="1-1-pengertian-diet">1.1 Pengertian Diet</h3>
+            <p>
+              Diet adalah pola atau pengaturan makan dan minum seseorang sehari-hari. Setiap orang sebenarnya menjalani diet. Diet sehat adalah pola makan yang memenuhi kebutuhan gizi, menjaga kesehatan, dan menyesuaikan asupan energi dengan aktivitas.
+            </p>
+            <p>
+              Tujuannya tidak selalu menurunkan berat badan. Diet juga dapat dilakukan untuk menambah atau mempertahankan berat badan, serta membantu mengelola penyakit tertentu.
+            </p>
+            <p>
+              Kata “diet” sering disalahartikan sebagai menahan lapar atau berhenti makan nasi. Pemahaman yang keliru ini dapat mendorong seseorang memilih cara yang membahayakan kesehatan.
+            </p>
+
+            <h3 id="1-2-pengertian-gaya-hidup-sehat">1.2 Pengertian Gaya Hidup Sehat</h3>
+            <p>
+              Gaya hidup sehat merupakan serangkaian kebiasaan untuk menjaga dan meningkatkan kesehatan fisik maupun mental. Kebiasaan tersebut mencakup pola makan, aktivitas fisik, olahraga, istirahat, tidur yang cukup, serta pengelolaan stres.
+            </p>
+            <p>
+              Perubahan tidak harus dilakukan sekaligus dalam jumlah besar. Mulai dari kebiasaan sederhana yang dilakukan secara bertahap dan konsisten.
+            </p>
+
+            <h3 id="1-3-hubungan-pola-makan-dan-aktivitas-fisik">1.3 Hubungan Pola Makan dan Aktivitas Fisik</h3>
+            <p>
+              Pola makan dan aktivitas fisik saling melengkapi. Makanan menyediakan energi dan zat gizi, sementara aktivitas fisik menjaga kebugaran, kekuatan otot, kesehatan jantung, dan fungsi tubuh secara keseluruhan. Keduanya perlu diperhatikan secara seimbang.
+            </p>
+
+            <h3 id="1-4-empat-prinsip-diet-sehat-who">1.4 Empat Prinsip Diet Sehat (WHO)</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Prinsip</th>
+                    <th scope="col">Penjelasan</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Kecukupan</strong></td>
+                    <td>Kebutuhan zat gizi terpenuhi tanpa berlebihan sehingga tidak terjadi kekurangan gizi.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Keseimbangan</strong></td>
+                    <td>Energi masuk seimbang dengan yang digunakan; protein, lemak, dan karbohidrat proporsional.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Moderasi</strong></td>
+                    <td>Membatasi makanan atau zat yang dapat merugikan, seperti gula, garam, dan lemak tidak sehat.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Keberagaman</strong></td>
+                    <td>Mengonsumsi beragam makanan bergizi, baik antarkelompok maupun dalam satu kelompok pangan.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 id="1-5-mengukur-status-berat-badan-imt">1.5 Mengukur Status Berat Badan (IMT)</h3>
+            <p>
+              <strong>Indeks Massa Tubuh (IMT)</strong> = berat badan (kg) &divide; [tinggi badan (m)]&sup2;.<br>
+              <em>Contoh: 65 kg dan tinggi 1,60 m &rarr; IMT = 25,4.</em>
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Kategori (Indonesia)</th>
+                    <th scope="col">IMT (kg/m&sup2;)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Sangat kurus</td>
+                    <td>&lt; 17,0</td>
+                  </tr>
+                  <tr>
+                    <td>Kurus</td>
+                    <td>17,0 – &lt; 18,5</td>
+                  </tr>
+                  <tr>
+                    <td>Normal</td>
+                    <td>18,5 – 25,0</td>
+                  </tr>
+                  <tr>
+                    <td>Gemuk (kelebihan ringan)</td>
+                    <td>&gt; 25,0 – 27,0</td>
+                  </tr>
+                  <tr>
+                    <td>Obesitas (kelebihan berat)</td>
+                    <td>&gt; 27,0</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <aside class="callout callout--note">
+              <span class="callout__label">Catatan</span>
+              <p style="margin-bottom: 0;">
+                IMT tidak membedakan otot dan lemak. Gunakan juga lingkar pinggang dan penilaian tenaga kesehatan bila diperlukan. WHO memakai batas internasional berbeda (&ge;25 overweight, &ge;30 obesitas).
+              </p>
+            </aside>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-1" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 1">
+                <span><a href="./jelajahi.html">&larr; Kembali ke Jelajahi Atlas</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-2">Bab berikutnya: Prinsip Dasar Fat Loss &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 2 -->
+          <article id="bab-2" class="chapter-section" aria-labelledby="judul-bab-2">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 02</span>
+              <h2 id="judul-bab-2">2. Prinsip Dasar Fat Loss &amp; Diet Sehat</h2>
+            </header>
+
+            <h3 id="2-1-inti-ilmiah-fat-loss">2.1 Inti Ilmiah Fat Loss</h3>
+            <p>
+              Fat loss terjadi ketika kamu berada di <strong>defisit kalori</strong> (kalori masuk lebih sedikit daripada kalori keluar) dalam jangka waktu yang cukup. Tidak ada jalan pintas ajaib.
+            </p>
+            <p><strong>Target realistis untuk pemula:</strong></p>
+            <ul>
+              <li><strong>Penurunan berat badan:</strong> 0,5 – 1 kg per minggu (sekitar 2–4 kg per bulan)</li>
+              <li><strong>Defisit kalori harian:</strong> sekitar 300–500 kalori di bawah maintenance</li>
+              <li><strong>Fokus utama:</strong> mempertahankan otot sebanyak mungkin saat menurunkan lemak</li>
+            </ul>
+
+            <h3 id="2-2-prioritas-makronutrien">2.2 Prioritas Makronutrien</h3>
+            <p>Urutan prioritas saat mengatur makanan:</p>
+            <ol>
+              <li><strong>Protein</strong> — 1,6–2,2 g per kg berat badan (sangat penting untuk menjaga otot).</li>
+              <li><strong>Lemak</strong> — minimal 0,6–0,8 g per kg (untuk hormon &amp; kesehatan).</li>
+              <li><strong>Karbohidrat</strong> — sisanya. Jangan dibuang total, terutama jika kamu latihan.</li>
+            </ol>
+            <ul>
+              <li><strong>Sumber protein bagus:</strong> dada ayam, telur, ikan, daging, tahu/tempe, Greek yogurt, whey protein.</li>
+              <li><strong>Sumber lemak baik:</strong> alpukat, kacang-kacangan, minyak zaitun, ikan berlemak, telur.</li>
+            </ul>
+
+            <h3 id="2-3-pedoman-isi-piringku-kemenkes">2.3 Pedoman Isi Piringku (Kemenkes)</h3>
+            <p>
+              Panduan visual sederhana untuk Indonesia: setengah piring sayur dan buah, setengah lainnya makanan pokok dan lauk-pauk.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Kelompok Pangan</th>
+                    <th scope="col">Porsi Piring</th>
+                    <th scope="col">Contoh</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Makanan pokok</strong></td>
+                    <td>1/3 – 1/2</td>
+                    <td>Nasi, jagung, ubi, kentang, roti gandum</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sayuran</strong></td>
+                    <td>1/3</td>
+                    <td>Bayam, wortel, kangkung, brokoli, buncis</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lauk-pauk (protein)</strong></td>
+                    <td>1/6 – 1/4</td>
+                    <td>Ikan, telur, ayam, tahu, tempe</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Buah</strong></td>
+                    <td>1/6</td>
+                    <td>Pepaya, pisang, jeruk, semangka</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Batasi gula bebas (&lt;10% energi harian), garam (&lt;5 g/hari), dan lemak total maksimal sekitar 30% energi. Utamakan air putih.
+            </p>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-2" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 2">
+                <span><a href="#bab-1">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-3">Bab berikutnya: Penyebab Kelebihan Berat Badan &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 3 -->
+          <article id="bab-3" class="chapter-section" aria-labelledby="judul-bab-3">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 03</span>
+              <h2 id="judul-bab-3">3. Penyebab Kelebihan Berat Badan</h2>
+            </header>
+
+            <p>
+              Penyebab mendasar adalah ketidakseimbangan energi yang masuk (dari makanan &amp; minuman) dengan yang dikeluarkan tubuh. Namun, obesitas umumnya dipengaruhi banyak faktor, bukan semata-mata kemauan.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Faktor</th>
+                    <th scope="col">Contoh / Penjelasan</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Pola makan</strong></td>
+                    <td>Minuman manis, gorengan, makanan cepat saji, porsi besar; kurang sayur &amp; buah.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Aktivitas fisik</strong></td>
+                    <td>Banyak duduk, lama menatap layar, jarang berolahraga.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lingkungan</strong></td>
+                    <td>Makanan tinggi kalori mudah &amp; murah; ruang gerak terbatas (<em>obesogenic environment</em>).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Psikososial</strong></td>
+                    <td>Stres, makan karena emosi/bosan, pengaruh keluarga &amp; teman.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Genetik</strong></td>
+                    <td>Faktor keturunan memengaruhi nafsu makan dan penyimpanan lemak (kerentanan).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Kondisi kesehatan</strong></td>
+                    <td>Gangguan hormon (misalnya tiroid), obat tertentu.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Istirahat</strong></td>
+                    <td>Kurang tidur meningkatkan rasa lapar (ghrelin naik, leptin turun).</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Di Indonesia, prevalensi obesitas dewasa meningkat dari 21,8% (2018) menjadi 23,4% (2023). Dampaknya meliputi risiko penyakit jantung, stroke, diabetes tipe 2, gangguan sendi, beberapa jenis kanker, serta penurunan kualitas hidup dan produktivitas.
+            </p>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-3" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 3">
+                <span><a href="#bab-2">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-4">Bab berikutnya: Cara Diet yang Efektif &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 4 -->
+          <article id="bab-4" class="chapter-section" aria-labelledby="judul-bab-4">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 04</span>
+              <h2 id="judul-bab-4">4. Cara Diet yang Efektif &amp; Langkah Praktis</h2>
+            </header>
+
+            <h3 id="4-1-langkah-praktis-memulai">4.1 Langkah Praktis Memulai</h3>
+            <ol>
+              <li><strong>Hitung kalori kasar:</strong> Berat badan (kg) &times; 30–35 &approx; maintenance. Kurangi 300–500 kalori. <em>Contoh: 70 kg &times; 32 = 2.240 &rarr; target sekitar 1.700–1.900 kkal.</em></li>
+              <li><strong>Prioritaskan protein:</strong> 1,6–2,2 g/kg. Pastikan setiap makan utama mengandung protein cukup.</li>
+              <li><strong>Mulai latihan kekuatan:</strong> Program sederhana 3 hari <em>full body</em>. Fokus teknik dulu, lalu <em>progressive overload</em>.</li>
+              <li><strong>Tingkatkan langkah harian:</strong> Target 7.000–10.000 langkah. Jalan setelah makan sangat membantu.</li>
+              <li><strong>Perbaiki tidur:</strong> 7–9 jam per malam, jam konsisten, kurangi layar sebelum tidur.</li>
+              <li><strong>Track &amp; sesuaikan:</strong> Setelah 2–3 minggu evaluasi (berat, performa gym, energi). Sesuaikan bila perlu.</li>
+            </ol>
+
+            <h3 id="4-2-target-realistis">4.2 Target Realistis</h3>
+            <p>
+              Penurunan <strong>5–10% dari berat awal</strong> sudah memberi manfaat kesehatan yang berarti dan lebih mudah dipertahankan dibanding penurunan ekstrem. Hasil signifikan biasanya terlihat setelah <strong>4–8 minggu konsisten</strong>.
+            </p>
+
+            <h3 id="4-3-contoh-menu-sehari-inspirasi">4.3 Contoh Menu Sehari (Inspirasi)</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Waktu</th>
+                    <th scope="col">Contoh Menu</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Sarapan</strong></td>
+                    <td>Nasi/roti gandum + telur rebus + tumis bayam/selada + buah (apel/pisang) + air putih</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Makan siang</strong></td>
+                    <td>Nasi jagung/nasi + pepes/ikan + tumis tempe/buncis + pepaya/jeruk</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Makan malam</strong></td>
+                    <td>Nasi/kentang + ayam panggang/tahu-tempe + tumis brokoli-wortel + buah</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Selingan (opsional)</strong></td>
+                    <td>Buah, yoghurt rendah gula, kacang porsi sesuai, telur rebus</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              <em>Porsi disesuaikan kebutuhan individu, aktivitas, dan rasa lapar. Gunakan prinsip Isi Piringku.</em>
+            </p>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-4" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 4">
+                <span><a href="#bab-3">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-5">Bab berikutnya: Latihan, NEAT, Tidur &amp; Stres &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 5 -->
+          <article id="bab-5" class="chapter-section" aria-labelledby="judul-bab-5">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 05</span>
+              <h2 id="judul-bab-5">5. Selain Pola Makan: Latihan, NEAT, Tidur &amp; Stres</h2>
+            </header>
+
+            <h3 id="5-1-latihan-kekuatan">5.1 Latihan Kekuatan (Fondasi Fat Loss Berkualitas)</h3>
+            <p>
+              Tanpa latihan kekuatan, tubuh cenderung kehilangan otot bersama lemak &rarr; metabolisme turun dan hasil <em>“skinny-fat”</em>.
+            </p>
+            <ul>
+              <li>Latihan 3–4 kali per minggu (<em>full body</em> atau <em>upper/lower</em>).</li>
+              <li>Fokus gerakan <em>compound</em>: squat, hip thrust, push-up/bench, row, pull-up/lat pulldown, overhead press.</li>
+              <li><em>Progressive overload</em>: naikkan beban atau repetisi secara bertahap.</li>
+              <li>Saat <em>cutting</em>, prioritaskan intensitas &amp; kualitas set, bukan volume berlebihan.</li>
+            </ul>
+
+            <h3 id="5-2-aktivitas-harian-neat-cardio">5.2 Aktivitas Harian (NEAT) &amp; Cardio</h3>
+            <p>
+              <strong>NEAT</strong> (<em>Non-Exercise Activity Thermogenesis</em>) adalah kalori dari aktivitas sehari-hari di luar latihan formal. Sering lebih berpengaruh daripada sesi cardio panjang.
+            </p>
+            <ul>
+              <li>Target langkah: 7.000–10.000 per hari sudah sangat baik.</li>
+              <li>Jalan kaki setelah makan, naik tangga, berdiri lebih sering.</li>
+              <li>Cardio tambahan (opsional): <em>low-intensity</em> seperti <em>incline walking</em> lebih <em>sustainable</em>.</li>
+            </ul>
+            <p>
+              Rekomendasi umum aktivitas fisik dewasa: minimal 150–300 menit aktivitas sedang per minggu + latihan kekuatan &ge;2 hari.
+            </p>
+
+            <h3 id="5-3-tidur-berkualitas">5.3 Tidur Berkualitas</h3>
+            <p>
+              Kurang tidur meningkatkan rasa lapar, menurunkan <em>recovery</em>, dan membuat keputusan makan lebih buruk. <strong>Target: 7–9 jam per malam.</strong>
+            </p>
+            <ul>
+              <li>Konsisten jam tidur &amp; bangun.</li>
+              <li>Kurangi layar 30–60 menit sebelum tidur.</li>
+              <li>Kamar gelap, sejuk, dan tenang.</li>
+            </ul>
+
+            <h3 id="5-4-manajemen-stres">5.4 Manajemen Stres</h3>
+            <p>
+              Stres kronis meningkatkan kortisol yang dapat mendorong penyimpanan lemak (terutama perut) dan memicu <em>emotional eating</em>. Teknik sederhana: jalan kaki, napas dalam, hobi, atau batasi paparan berita/media sosial berlebihan.
+            </p>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-5" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 5">
+                <span><a href="#bab-4">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-6">Bab berikutnya: Tracking Progress yang Benar &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 6 -->
+          <article id="bab-6" class="chapter-section" aria-labelledby="judul-bab-6">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 06</span>
+              <h2 id="judul-bab-6">6. Tracking Progress yang Benar</h2>
+            </header>
+
+            <p>
+              Jangan hanya mengandalkan timbangan. Berat badan fluktuatif karena air, makanan, hormon, dan isi saluran cerna.
+            </p>
+            <ul>
+              <li><strong>Timbang 1&times; seminggu</strong> (pagi hari, kondisi sama) &rarr; lihat tren mingguan, bukan fluktuasi harian.</li>
+              <li><strong>Foto progress</strong> setiap 2–4 minggu (cahaya &amp; pose sama).</li>
+              <li><strong>Ukur lingkar pinggang</strong> secara berkala.</li>
+              <li><strong>Catat performa gym</strong> (lebih kuat = sinyal bagus).</li>
+              <li><strong>Perhatikan energi</strong>, kualitas tidur, dan kemampuan menjalankan rutinitas.</li>
+            </ul>
+            <p>
+              Jika tren naik selama beberapa minggu, evaluasi rutinitas (minuman manis, porsi, aktivitas, tidur) dan buat penyesuaian kecil. Hindari reaksi ekstrem.
+            </p>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-6" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 6">
+                <span><a href="#bab-5">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-7">Bab berikutnya: Faktor Kegagalan Diet &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 7 -->
+          <article id="bab-7" class="chapter-section" aria-labelledby="judul-bab-7">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 07</span>
+              <h2 id="judul-bab-7">7. Faktor Kegagalan Diet &amp; Kesalahan Umum</h2>
+            </header>
+
+            <h3 id="7-1-faktor-kegagalan">7.1 Faktor yang Berkaitan dengan Kegagalan</h3>
+            <p>
+              Kegagalan diet (terutama berat badan kembali naik) berkaitan dengan beberapa kelompok faktor — bukan semata-mata kurang kemauan:
+            </p>
+            <ul>
+              <li><strong>Biologis:</strong> setelah turun, nafsu makan cenderung naik dan pengeluaran energi turun (adaptasi hormon).</li>
+              <li><strong>Perilaku makan:</strong> <em>weight cycling</em>, makan tidak terkendali, <em>binge</em>, makan karena emosi/stres.</li>
+              <li><strong>Psikologis &amp; motivasi:</strong> motivasi eksternal, rendah <em>self-efficacy</em>, kurang <em>self-monitoring</em>, kontrol makan kaku.</li>
+              <li><strong>Aktivitas fisik rendah.</strong></li>
+              <li><strong>Lingkungan, sosial, ekonomi:</strong> makanan tinggi kalori mudah didapat, dukungan sosial terbatas, harga &amp; ketersediaan pangan.</li>
+              <li><strong>Kepatuhan &amp; kesesuaian cara diet:</strong> diet terlalu ketat sulit dipertahankan; perbedaan jenis diet sering kecil secara klinis.</li>
+            </ul>
+
+            <h3 id="7-2-kesalahan-umum">7.2 Kesalahan Umum yang Harus Dihindari</h3>
+            <ul>
+              <li>Defisit terlalu ekstrem (di bawah 1.200–1.400 kkal tanpa alasan jelas) &rarr; metabolisme &amp; hormon terganggu, mudah <em>rebound</em>.</li>
+              <li>Hanya mengandalkan cardio, mengabaikan latihan kekuatan.</li>
+              <li>Protein terlalu rendah &rarr; otot hilang lebih banyak.</li>
+              <li>Tidak sabar. Hasil signifikan biasanya setelah 4–8 minggu konsisten.</li>
+              <li>Yo-yo diet berulang merusak hubungan dengan makanan.</li>
+              <li>Mengabaikan tidur dan stres.</li>
+              <li>Terlalu sering menimbang dan panik dengan fluktuasi harian.</li>
+              <li>Mengubah semua kebiasaan sekaligus atau mengikuti tren tanpa menyesuaikan kebutuhan tubuh.</li>
+            </ul>
+
+            <h3 id="7-3-data-penting">7.3 Data Penting</h3>
+            <p>
+              Meta-analisis jangka panjang menunjukkan lebih dari separuh berat yang hilang sering kembali dalam dua tahun, dan pada lima tahun <strong>lebih dari 80% dapat kembali</strong>. Hanya sekitar <strong>20%</strong> yang berhasil mempertahankan penurunan &ge;10% selama setidaknya satu tahun. Karena itu, fokus pada kebiasaan jangka panjang sangat krusial.
+            </p>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-7" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 7">
+                <span><a href="#bab-6">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-8">Bab berikutnya: Mempertahankan Hasil &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 8 -->
+          <article id="bab-8" class="chapter-section" aria-labelledby="judul-bab-8">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 08</span>
+              <h2 id="judul-bab-8">8. Mempertahankan Hasil (Weight Loss Maintenance)</h2>
+            </header>
+
+            <h3 id="8-1-apa-itu-weight-loss-maintenance">8.1 Apa itu Weight Loss Maintenance?</h3>
+            <p>
+              Tahap setelah berhasil menurunkan berat badan: menjaga hasil tanpa terus-menerus menjalani pembatasan ketat. Fokus beralih dari “menurunkan secepat mungkin” menjadi membentuk pola yang realistis dan dapat dijalankan seumur hidup.
+            </p>
+            <p>
+              Angka timbangan tidak harus selalu sama setiap hari. Yang penting adalah tren relatif stabil sambil menjaga kesehatan, energi, kebugaran, dan kualitas hidup.
+            </p>
+
+            <h3 id="8-2-mengapa-berat-naik-kembali">8.2 Mengapa Berat Badan Bisa Naik Kembali?</h3>
+            <ul>
+              <li>Perubahan sinyal lapar-kenyang (nafsu makan lebih kuat).</li>
+              <li>Kebutuhan energi menurun karena tubuh lebih ringan.</li>
+              <li>Kebiasaan lama kembali setelah aturan ketat dihentikan.</li>
+              <li>Lingkungan &amp; rutinitas (stres, makan di luar, jadwal padat).</li>
+              <li>Tidur dan aktivitas yang memburuk.</li>
+            </ul>
+
+            <h3 id="8-3-strategi-praktis-pemeliharaan">8.3 Strategi Praktis Pemeliharaan</h3>
+            <ol>
+              <li><strong>Pertahankan kebiasaan realistis</strong> (sayur + protein, batasi minuman manis, aktivitas yang disukai).</li>
+              <li><strong>Sesuaikan porsi dengan kondisi sekarang</strong> (tubuh lebih ringan butuh energi lebih sedikit).</li>
+              <li><strong>Tetapkan ukuran keberhasilan yang lebih luas:</strong> kebugaran, kekuatan, tidur, lingkar pinggang, energi.</li>
+              <li><strong>Rencanakan dukungan jangka panjang:</strong> <em>meal plan</em>, menu cadangan, cara menghadapi acara sosial.</li>
+              <li><strong>Pantau tren mingguan</strong>, bukan reaksi harian. Jika naik, evaluasi &amp; penyesuaian kecil.</li>
+            </ol>
+
+            <h3 id="8-4-menghadapi-kemunduran">8.4 Menghadapi Kemunduran</h3>
+            <p>
+              Periode naik atau longgar adalah normal. Jangan anggap gagal total. Kembali ke pola normal, hindari puasa ekstrem atau hukuman olahraga. Jika ada rasa takut berlebihan terhadap makanan, rasa bersalah kuat, atau perilaku berbahaya, segera cari bantuan tenaga kesehatan.
+            </p>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-8" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 8">
+                <span><a href="#bab-7">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-9">Bab berikutnya: Meal Planning &amp; Label Gizi &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 9 -->
+          <article id="bab-9" class="chapter-section" aria-labelledby="judul-bab-9">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 09</span>
+              <h2 id="judul-bab-9">9. Meal Planning &amp; Membaca Label Gizi</h2>
+            </header>
+
+            <h3 id="9-1-meal-planning-sederhana">9.1 Meal Planning Sederhana</h3>
+            <p>
+              Rencanakan makanan sebelum lapar datang. Tujuannya mengurangi keputusan mendadak, mengatur belanja, dan menjaga pola tetap terarah.
+            </p>
+            <ul>
+              <li>Periksa jadwal minggu ini (hari sibuk vs longgar).</li>
+              <li>Pilih beberapa menu inti yang bisa diputar.</li>
+              <li>Buat daftar belanja berdasarkan kelompok pangan.</li>
+              <li>Siapkan bahan lebih awal (rebus telur, cuci sayur, masak lauk untuk 1–2 kali).</li>
+              <li>Sediakan menu cadangan (telur, tempe, buah, oatmeal, produk kemasan yang sudah dicek label).</li>
+            </ul>
+
+            <h3 id="9-2-contoh-meal-plan-7-hari">9.2 Contoh Meal Plan 7 Hari (Inspirasi)</h3>
+            <p>
+              <em>Porsi disesuaikan kebutuhan. Ganti dengan bahan lokal sejenis sesuai ketersediaan &amp; harga.</em>
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Hari</th>
+                    <th scope="col">Sarapan</th>
+                    <th scope="col">Makan Siang</th>
+                    <th scope="col">Makan Malam</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Senin</strong></td>
+                    <td>Nasi, telur, tumis bayam, pisang</td>
+                    <td>Nasi, ikan kembung, sayur bening, pepaya</td>
+                    <td>Nasi, tempe, tumis kol-wortel, jeruk</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Selasa</strong></td>
+                    <td>Oatmeal/roti, susu, pisang</td>
+                    <td>Nasi, ayam, lalapan, sayur sop</td>
+                    <td>Kentang, telur, tumis buncis, pepaya</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Rabu</strong></td>
+                    <td>Nasi, tahu-tempe, timun-tomat</td>
+                    <td>Nasi, ikan lele, sayur asem, semangka</td>
+                    <td>Nasi, telur dadar sayur, kangkung, jeruk</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Kamis</strong></td>
+                    <td>Roti gandum, telur, buah</td>
+                    <td>Nasi, ayam, sayur lodeh, pepaya</td>
+                    <td>Nasi jagung, tempe, tumis sawi, pisang</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Jumat</strong></td>
+                    <td>Ubi rebus, telur, buah</td>
+                    <td>Nasi, ikan pindang, sayur bening, jambu</td>
+                    <td>Nasi, tahu, sup sayur, jeruk</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sabtu</strong></td>
+                    <td>Nasi, omelet sayur, pisang</td>
+                    <td>Nasi, ikan/ayam, capcay, buah</td>
+                    <td>Jagung/kentang, tempe, kangkung, pepaya</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Minggu</strong></td>
+                    <td>Oatmeal/roti, telur, buah</td>
+                    <td>Nasi, ikan bakar, urap, buah</td>
+                    <td>Nasi, tahu-tempe, sup bening, semangka</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 id="9-3-cara-membaca-label-gizi">9.3 Cara Membaca Label Informasi Nilai Gizi</h3>
+            <ul>
+              <li><strong>Periksa:</strong> takaran saji, jumlah sajian per kemasan, energi total, lemak (total &amp; jenuh), protein, karbohidrat &amp; gula total, garam (natrium), serta %AKG.</li>
+              <li><strong>Kesalahan umum:</strong> membaca angka per sajian tetapi mengonsumsi seluruh kemasan yang berisi lebih dari satu sajian. Selalu kalikan sesuai jumlah yang benar-benar dimakan.</li>
+              <li><strong>Bandingkan</strong> produk sejenis berdasarkan ukuran yang sama. Jangan menilai hanya dari satu angka atau klaim di depan kemasan (“rendah lemak”, “tanpa gula tambahan”).</li>
+            </ul>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-9" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 9">
+                <span><a href="#bab-8">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-10">Bab berikutnya: Mitos vs Fakta &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 10 -->
+          <article id="bab-10" class="chapter-section" aria-labelledby="judul-bab-10">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 10</span>
+              <h2 id="judul-bab-10">10. Mitos vs Fakta</h2>
+            </header>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Mitos</th>
+                    <th scope="col">Fakta</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Diet harus berhenti makan nasi.</td>
+                    <td>Nasi boleh dalam porsi sesuai kebutuhan; pilih beras merah bila memungkinkan untuk serat lebih.</td>
+                  </tr>
+                  <tr>
+                    <td>Melewatkan sarapan pasti membuat kurus.</td>
+                    <td>Yang menentukan adalah keseluruhan pola makan dan aktivitas, bukan satu waktu makan.</td>
+                  </tr>
+                  <tr>
+                    <td>Semua lemak itu buruk.</td>
+                    <td>Lemak dibutuhkan tubuh. Utamakan lemak tak jenuh (ikan, kacang, alpukat).</td>
+                  </tr>
+                  <tr>
+                    <td>Jus buah boleh diminum sebanyaknya.</td>
+                    <td>Jus mengandung gula bebas; buah utuh lebih dianjurkan.</td>
+                  </tr>
+                  <tr>
+                    <td>Makin cepat turun, makin baik.</td>
+                    <td>Penurunan bertahap lebih aman dan jauh lebih mudah dipertahankan.</td>
+                  </tr>
+                  <tr>
+                    <td>Diet hanya soal menurunkan berat badan.</td>
+                    <td>Diet adalah pengaturan pola makan untuk memenuhi gizi dan kesehatan secara keseluruhan.</td>
+                  </tr>
+                  <tr>
+                    <td>Makanan sehat selalu mahal.</td>
+                    <td>Telur, tempe, tahu, sayur &amp; buah lokal, ikan lokal sangat terjangkau dan bergizi.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-10" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 10">
+                <span><a href="#bab-9">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#bab-11">Bab berikutnya: Rangkuman &amp; Rekomendasi &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- BAB 11 -->
+          <article id="bab-11" class="chapter-section" aria-labelledby="judul-bab-11">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Bab 11</span>
+              <h2 id="judul-bab-11">11. Rangkuman &amp; Rekomendasi</h2>
+            </header>
+
+            <h3 id="11-1-inti-yang-perlu-diingat">11.1 Inti yang Perlu Diingat</h3>
+            <ul>
+              <li><strong>Fat loss</strong> = defisit kalori yang <em>manageable</em> + protein cukup + latihan kekuatan + <em>recovery</em> baik.</li>
+              <li><strong>Diet sehat</strong> = kecukupan, keseimbangan, moderasi, keberagaman (WHO) + Pedoman Gizi Seimbang Indonesia.</li>
+              <li><strong>Konsistensi mengalahkan kesempurnaan.</strong> Aturan 80/20: 80% pilihan mendukung tujuan, 20% fleksibilitas.</li>
+              <li><strong>Mempertahankan hasil lebih sulit daripada menurunkan.</strong> Fokus pada kebiasaan seumur hidup.</li>
+              <li><strong>Kegagalan diet biasanya multifaktorial</strong> — bukan sekadar “kurang niat”.</li>
+            </ul>
+
+            <h3 id="11-2-kapan-harus-berkonsultasi">11.2 Kapan Harus Berkonsultasi?</h3>
+            <p>Segera temui dokter atau ahli gizi jika:</p>
+            <ul>
+              <li>Memiliki kondisi medis (diabetes, PCOS, tiroid, gangguan makan, dll.).</li>
+              <li>Mengalami penurunan/kenaikan berat yang tidak dapat dijelaskan.</li>
+              <li>Mengalami gejala berbahaya (pingsan, nyeri dada, rambut rontok banyak, haid terganggu, rasa takut berlebihan terhadap makanan).</li>
+              <li>Setelah berulang kali gagal dengan pendekatan mandiri.</li>
+            </ul>
+
+            <h3 id="11-3-rekomendasi-buku-sumber">11.3 Rekomendasi Buku &amp; Sumber</h3>
+            <ul>
+              <li><em>The Hungry Brain</em> — Stephan J. Guyenet (mengapa kita overeat dari sisi biologi &amp; otak)</li>
+              <li><em>Atomic Habits</em> — James Clear (membangun kebiasaan jangka panjang)</li>
+              <li><em>Everything Fat Loss</em> — Ben Carpenter (ringkas, berbasis sains)</li>
+              <li><em>How Not to Diet</em> — Michael Greger (banyak data whole-food)</li>
+              <li><strong>Buku Indonesia:</strong> <em>Slim is Easy</em> (Rita Ramayulis), <em>Design Your Fit Life</em> (Guguh Sujatmiko)</li>
+              <li><strong>Sumber online berkualitas:</strong> Examine.com, Stronger by Science, Renaissance Periodization, konten edukatif berbasis bukti.</li>
+            </ul>
+
+            <h3 id="11-4-penutup">11.4 Penutup</h3>
+            <p>
+              Fat loss dan diet sehat yang berhasil bukan tentang menemukan diet ajaib, melainkan memahami prinsip sederhana lalu menerapkannya secara konsisten: defisit yang <em>manageable</em>, protein cukup, latihan kekuatan, tidur &amp; <em>recovery</em> bagus, serta kebiasaan yang bisa dipertahankan seumur hidup.
+            </p>
+            <p>
+              Mulai dari yang kecil. Perbaiki satu atau dua hal dulu (misalnya protein + langkah harian), lalu tambahkan yang lain. Proses ini adalah maraton, bukan sprint.
+            </p>
+            <p>
+              Semoga bermanfaat. Konsisten adalah kuncinya.
+            </p>
+
+            <footer class="chapter-footer">
+              <button type="button" class="btn btn-primary btn-complete" data-complete-chapter="bab-11" aria-pressed="false">
+                Tandai bab selesai
+              </button>
+              <nav class="chapter-footer__nav" aria-label="Navigasi Bab 11">
+                <span><a href="#bab-10">&larr; Bab sebelumnya</a></span>
+                <span><a href="#daftar-isi-panel">Daftar Isi</a></span>
+                <span><a href="#daftar-pustaka">Daftar Pustaka &rarr;</a></span>
+              </nav>
+            </footer>
+          </article>
+
+          <!-- DAFTAR PUSTAKA -->
+          <section id="daftar-pustaka" class="chapter-section" aria-labelledby="judul-daftar-pustaka">
+            <header class="chapter-section__header">
+              <span class="chapter-num">Referensi</span>
+              <h2 id="judul-daftar-pustaka">Daftar Pustaka (Terpilih)</h2>
+            </header>
+
+            <ol>
+              <li>Badan Pengawas Obat dan Makanan Republik Indonesia. (2026). <em>Peraturan BPOM Nomor 10 Tahun 2026 tentang Informasi Nilai Gizi pada Label Pangan Olahan</em>.</li>
+              <li>Centers for Disease Control and Prevention. (2023). <em>Tips for keeping weight off</em>.</li>
+              <li>Elfhag, K., &amp; Rössner, S. (2005). Who succeeds in maintaining weight loss? <em>Obesity Reviews</em>.</li>
+              <li>Hall, K. D., &amp; Kahan, S. (2018). Maintenance of lost weight and long-term management of obesity. <em>Medical Clinics of North America</em>.</li>
+              <li>Kementerian Kesehatan Republik Indonesia. (2014). <em>Peraturan Menteri Kesehatan Nomor 41 Tahun 2014 tentang Pedoman Gizi Seimbang</em>.</li>
+              <li>Kementerian Kesehatan Republik Indonesia. (2024). <em>Isi Piringku, panduan kebutuhan gizi seimbang harian</em>.</li>
+              <li>Sumithran, P., et al. (2011). Long-term persistence of hormonal adaptations to weight loss. <em>NEJM</em>.</li>
+              <li>Teixeira, P. J., et al. (2015). Successful behavior change in obesity interventions in adults. <em>BMC Medicine</em>.</li>
+              <li>Wing, R. R., &amp; Phelan, S. (2005). Long-term weight loss maintenance. <em>American Journal of Clinical Nutrition</em>.</li>
+              <li>World Health Organization. (2025/2026). <em>Obesity and overweight; Healthy diet (Fact sheets)</em>.</li>
+              <li>Sumber pendukung lain: Cleveland Clinic, NIDDK, UNICEF Indonesia, serta berbagai konten edukasi berbasis bukti mengenai fat loss dan gizi seimbang.</li>
+            </ol>
+
+            <aside class="callout callout--note">
+              <span class="callout__label">Akhir E-Book</span>
+              <p style="margin-bottom: 0;">
+                Materi ini dirangkum dan disesuaikan untuk keperluan edukasi. Selalu konsultasikan dengan tenaga kesehatan profesional untuk kondisi pribadi.
+              </p>
+            </aside>
+
+            <nav class="chapter-footer__nav" aria-label="Navigasi akhir Ruang Baca">
+              <span><a href="#bab-11">&larr; Kembali ke Bab 11</a></span>
+              <span><a href="./progres.html">Lihat Progres Membaca &rarr;</a></span>
+            </nav>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <div class="site-footer__brand">ATLAS SEHAT</div>
+        <p class="site-footer__note">
+          Materi ini bersifat edukasi umum untuk orang dewasa sehat. Tidak menggantikan saran dokter atau ahli gizi.
+        </p>
+      </div>
+      <nav aria-label="Navigasi footer">
+        <ul class="site-footer__links">
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="./jelajahi.html">Jelajahi Atlas</a></li>
+          <li><a href="./baca.html">Ruang Baca</a></li>
+          <li><a href="./infografik.html">Infografik</a></li>
+          <li><a href="./progres.html">Progres</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/chapters-data.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/reading-progress.js"></script>
+</body>
+</html>

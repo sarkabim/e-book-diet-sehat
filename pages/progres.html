@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progres Membaca — Atlas Sehat</title>
+  <meta name="description" content="Pantau bab yang telah diselesaikan dalam e-book Atlas Sehat secara lokal di browser Anda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:opsz,wght@9..144,500..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lompat ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="../index.html">
+        <span>ATLAS SEHAT</span>
+        <span class="site-logo__edition">Edisi 2026</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="nav-utama"
+        aria-label="Buka menu navigasi"
+      >
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="nav-utama" data-nav-menu aria-label="Navigasi utama">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../index.html">Beranda</a></li>
+          <li><a class="site-nav__link" href="./jelajahi.html">Jelajahi Atlas</a></li>
+          <li><a class="site-nav__link" href="./baca.html">Ruang Baca</a></li>
+          <li><a class="site-nav__link" href="./infografik.html">Infografik</a></li>
+          <li><a class="site-nav__link" href="./progres.html" aria-current="page">Progres</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama" class="page-main">
+    <div class="container">
+      <section class="page-intro">
+        <span class="eyebrow">Catatan Bacaan</span>
+        <h1>Progres Membaca</h1>
+        <p class="page-intro__lead">
+          Pantau 11 bab utama yang sudah Anda tandai selesai. Progres disimpan lokal di browser dan perangkat ini, sehingga tidak otomatis tersinkron ke perangkat lain.
+        </p>
+      </section>
+
+      <aside class="callout callout--caution" data-storage-warning hidden aria-label="Peringatan penyimpanan browser">
+        <span class="callout__label">Penyimpanan Browser Tidak Tersedia</span>
+        <p style="margin-bottom: 0;">
+          Browser Anda membatasi akses <code>localStorage</code>. Anda tetap dapat membaca seluruh materi, tetapi progres tidak akan tersimpan setelah halaman dimuat ulang.
+        </p>
+      </aside>
+
+      <!-- Ringkasan Progres -->
+      <section class="progress-summary-card" aria-label="Ringkasan progres membaca">
+        <div>
+          <div class="progress-summary__percent" data-progress-percent>0%</div>
+          <div style="margin-top: 0.35rem; font-weight: 600;" data-progress-count>0 / 11 bab selesai</div>
+        </div>
+        <div>
+          <div
+            class="progress-bar"
+            role="progressbar"
+            aria-label="Persentase bab utama selesai"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+            data-progress-bar
+          >
+            <div class="progress-bar__fill" data-progress-fill></div>
+          </div>
+          <p style="margin: 0.75rem 0 0; font-size: 0.92rem; color: var(--color-muted);">
+            Persentase dihitung dari jumlah bab utama yang selesai dibandingkan total 11 bab utama e-book.
+          </p>
+        </div>
+      </section>
+
+      <!-- Daftar 11 Bab -->
+      <section aria-labelledby="daftar-progres-judul">
+        <h2 id="daftar-progres-judul" style="margin-bottom: var(--space-4);">Daftar 11 Bab Utama</h2>
+        <ul class="progress-list">
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">01</span>
+              <a class="progress-item__title" href="./baca.html#bab-1">Pendahuluan: Memahami Diet &amp; Gaya Hidup Sehat</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-1">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-1" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-1">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">02</span>
+              <a class="progress-item__title" href="./baca.html#bab-2">Prinsip Dasar Fat Loss &amp; Diet Sehat</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-2">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-2" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-2">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">03</span>
+              <a class="progress-item__title" href="./baca.html#bab-3">Penyebab Kelebihan Berat Badan</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-3">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-3" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-3">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">04</span>
+              <a class="progress-item__title" href="./baca.html#bab-4">Cara Diet yang Efektif &amp; Langkah Praktis</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-4">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-4" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-4">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">05</span>
+              <a class="progress-item__title" href="./baca.html#bab-5">Selain Pola Makan: Latihan, NEAT, Tidur &amp; Stres</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-5">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-5" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-5">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">06</span>
+              <a class="progress-item__title" href="./baca.html#bab-6">Tracking Progress yang Benar</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-6">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-6" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-6">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">07</span>
+              <a class="progress-item__title" href="./baca.html#bab-7">Faktor Kegagalan Diet &amp; Kesalahan Umum</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-7">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-7" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-7">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">08</span>
+              <a class="progress-item__title" href="./baca.html#bab-8">Mempertahankan Hasil (Weight Loss Maintenance)</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-8">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-8" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-8">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">09</span>
+              <a class="progress-item__title" href="./baca.html#bab-9">Meal Planning &amp; Membaca Label Gizi</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-9">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-9" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-9">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">10</span>
+              <a class="progress-item__title" href="./baca.html#bab-10">Mitos vs Fakta</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-10">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-10" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-10">Buka bab</a>
+            </div>
+          </li>
+
+          <li class="progress-item">
+            <div class="progress-item__info">
+              <span class="chapter-num">11</span>
+              <a class="progress-item__title" href="./baca.html#bab-11">Rangkuman &amp; Rekomendasi</a>
+            </div>
+            <div class="progress-item__actions">
+              <span class="status-badge" data-chapter-status="bab-11">Belum dibaca</span>
+              <button type="button" class="btn btn-secondary" data-complete-chapter="bab-11" aria-pressed="false">Tandai bab selesai</button>
+              <a class="btn btn-primary" href="./baca.html#bab-11">Buka bab</a>
+            </div>
+          </li>
+        </ul>
+
+        <div class="progress-controls">
+          <button type="button" class="btn btn-secondary" data-reset-progress>
+            Atur ulang progres
+          </button>
+          <a class="btn btn-primary" href="./baca.html">Lanjut ke Ruang Baca</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <div class="site-footer__brand">ATLAS SEHAT</div>
+        <p class="site-footer__note">
+          Materi ini bersifat edukasi umum untuk orang dewasa sehat. Tidak menggantikan saran dokter atau ahli gizi.
+        </p>
+      </div>
+      <nav aria-label="Navigasi footer">
+        <ul class="site-footer__links">
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="./jelajahi.html">Jelajahi Atlas</a></li>
+          <li><a href="./baca.html">Ruang Baca</a></li>
+          <li><a href="./infografik.html">Infografik</a></li>
+          <li><a href="./progres.html">Progres</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/chapters-data.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/reading-progress.js"></script>
+</body>
+</html>

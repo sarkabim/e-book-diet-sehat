@@ -1,0 +1,54 @@
+/* ==========================================================================
+   Atlas Sehat — Design Tokens
+   Mengikuti pedoman warna, tipografi, spasi, dan bentuk di DESAIN.md
+   ========================================================================== */
+
+:root {
+  /* Warna Utama (DESAIN.md Bagian 3) */
+  --color-forest: #294333;
+  --color-cream: #EDEBDD;
+  --color-sage: #D9DFC7;
+  --color-sand: #D7A66B;
+  --color-coral: #D87961;
+  --color-ink: #26352D;
+  --color-muted: #687267;
+  --color-paper: #F7F5EC;
+  --color-line: #D5D5C7;
+
+  /* Warna Turunan Fungsional (dari palet utama) */
+  --color-forest-hover: #1f3327;
+  --color-on-forest: #F7F5EC;
+  --color-sand-soft: rgba(215, 166, 107, 0.2);
+  --color-coral-soft: rgba(216, 121, 97, 0.14);
+
+  /* Tipografi (DESAIN.md Bagian 4) */
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", Arial, sans-serif;
+
+  /* Skala Spasi kelipatan 4/8px (DESAIN.md Bagian 5.2) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-14: 3.5rem;  /* 56px */
+  --space-20: 5rem;    /* 80px */
+
+  /* Layout & Ukuran */
+  --max-width: 1200px;
+  --reading-width: 68ch;
+  --header-height: 4.5rem;
+
+  /* Radius & Garis (DESAIN.md Bagian 5.3) */
+  --radius-sm: 8px;
+  --radius-card: 14px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+
+  /* Transisi Ringan (DESAIN.md Bagian 10) */
+  --transition-fast: 150ms ease;
+  --transition-medium: 200ms ease;
+  --transition-panel: 220ms ease;
+}

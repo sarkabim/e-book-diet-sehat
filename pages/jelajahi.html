@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelajahi Atlas — Atlas Sehat</title>
+  <meta name="description" content="Peta topik pengetahuan 11 bab panduan lengkap diet sehat, fat loss, dan pemeliharaan berat badan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:opsz,wght@9..144,500..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lompat ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="../index.html">
+        <span>ATLAS SEHAT</span>
+        <span class="site-logo__edition">Edisi 2026</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="nav-utama"
+        aria-label="Buka menu navigasi"
+      >
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="nav-utama" data-nav-menu aria-label="Navigasi utama">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../index.html">Beranda</a></li>
+          <li><a class="site-nav__link" href="./jelajahi.html" aria-current="page">Jelajahi Atlas</a></li>
+          <li><a class="site-nav__link" href="./baca.html">Ruang Baca</a></li>
+          <li><a class="site-nav__link" href="./infografik.html">Infografik</a></li>
+          <li><a class="site-nav__link" href="./progres.html">Progres</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama" class="page-main">
+    <div class="container">
+      <section class="page-intro">
+        <span class="eyebrow">Peta Pengetahuan</span>
+        <h1>Jelajahi Atlas</h1>
+        <p class="page-intro__lead">
+          Telusuri 11 bab panduan berdasarkan kelompok topik. Setiap titik pada peta terhubung langsung ke bab terkait di Ruang Baca.
+        </p>
+      </section>
+
+      <!-- Legenda Peta Pengetahuan -->
+      <aside class="atlas-legend" aria-label="Legenda peta topik">
+        <span class="atlas-legend__item">
+          <span class="atlas-legend__dot atlas-legend__dot--accent" aria-hidden="true"></span>
+          <span>Nomor 01–11 menunjukkan urutan bab e-book</span>
+        </span>
+        <span class="atlas-legend__item">
+          <span class="atlas-legend__dot" aria-hidden="true"></span>
+          <span>Klik topik mana saja untuk langsung membaca di Ruang Baca</span>
+        </span>
+      </aside>
+
+      <!-- Peta Topik 4 Wilayah Pengetahuan -->
+      <div class="atlas-map" aria-label="Jaringan topik Atlas Sehat">
+        <!-- Wilayah 1: Fondasi & Prinsip -->
+        <section class="atlas-cluster" aria-labelledby="wilayah-1">
+          <div class="atlas-cluster__head">
+            <div>
+              <span class="atlas-cluster__zone">Wilayah I • Konsep Dasar</span>
+              <h2 id="wilayah-1" class="atlas-cluster__title">Fondasi Diet Sehat &amp; Memahami Berat Badan</h2>
+            </div>
+          </div>
+
+          <div class="atlas-nodes atlas-nodes--3">
+            <a class="atlas-node" href="./baca.html#bab-1">
+              <div class="atlas-node__top">
+                <span class="chapter-num">01</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Pendahuluan: Memahami Diet &amp; Gaya Hidup Sehat</h3>
+              <p class="atlas-node__desc">Pengertian diet, gaya hidup sehat, hubungan pola makan dan aktivitas fisik, 4 prinsip WHO, dan IMT.</p>
+            </a>
+
+            <a class="atlas-node" href="./baca.html#bab-2">
+              <div class="atlas-node__top">
+                <span class="chapter-num">02</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Prinsip Dasar Fat Loss &amp; Diet Sehat</h3>
+              <p class="atlas-node__desc">Inti ilmiah defisit kalori, prioritas makronutrien (protein, lemak, karbohidrat), dan Isi Piringku.</p>
+            </a>
+
+            <a class="atlas-node" href="./baca.html#bab-3">
+              <div class="atlas-node__top">
+                <span class="chapter-num">03</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Penyebab Kelebihan Berat Badan</h3>
+              <p class="atlas-node__desc">Ketidakseimbangan energi dan berbagai faktor pola makan, lingkungan, psikososial, genetik, serta tidur.</p>
+            </a>
+          </div>
+        </section>
+
+        <div class="atlas-connector" aria-hidden="true">
+          <svg width="24" height="36" viewBox="0 0 24 36">
+            <line x1="12" y1="0" x2="12" y2="28" stroke="#687267" stroke-width="1.5" stroke-dasharray="4 4" />
+            <circle cx="12" cy="30" r="4" fill="#D7A66B" stroke="#294333" stroke-width="1.5" />
+          </svg>
+        </div>
+
+        <!-- Wilayah 2: Langkah Praktis & Gaya Hidup -->
+        <section class="atlas-cluster" aria-labelledby="wilayah-2">
+          <div class="atlas-cluster__head">
+            <div>
+              <span class="atlas-cluster__zone">Wilayah II • Penerapan Kebiasaan</span>
+              <h2 id="wilayah-2" class="atlas-cluster__title">Langkah Praktis, Latihan, Tidur &amp; Evaluasi</h2>
+            </div>
+          </div>
+
+          <div class="atlas-nodes atlas-nodes--3">
+            <a class="atlas-node" href="./baca.html#bab-4">
+              <div class="atlas-node__top">
+                <span class="chapter-num">04</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Cara Diet yang Efektif &amp; Langkah Praktis</h3>
+              <p class="atlas-node__desc">Enam langkah memulai, target realistis 5–10%, serta inspirasi contoh menu sehari.</p>
+            </a>
+
+            <a class="atlas-node" href="./baca.html#bab-5">
+              <div class="atlas-node__top">
+                <span class="chapter-num">05</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Selain Pola Makan: Latihan, NEAT, Tidur &amp; Stres</h3>
+              <p class="atlas-node__desc">Peran latihan kekuatan, aktivitas harian (NEAT), tidur 7–9 jam, dan manajemen stres.</p>
+            </a>
+
+            <a class="atlas-node" href="./baca.html#bab-6">
+              <div class="atlas-node__top">
+                <span class="chapter-num">06</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Tracking Progress yang Benar</h3>
+              <p class="atlas-node__desc">Memantau tren mingguan, foto berkala, lingkar pinggang, performa latihan, dan tingkat energi.</p>
+            </a>
+          </div>
+        </section>
+
+        <div class="atlas-connector" aria-hidden="true">
+          <svg width="24" height="36" viewBox="0 0 24 36">
+            <line x1="12" y1="0" x2="12" y2="28" stroke="#687267" stroke-width="1.5" stroke-dasharray="4 4" />
+            <circle cx="12" cy="30" r="4" fill="#D7A66B" stroke="#294333" stroke-width="1.5" />
+          </svg>
+        </div>
+
+        <!-- Wilayah 3: Tantangan & Pemeliharaan -->
+        <section class="atlas-cluster" aria-labelledby="wilayah-3">
+          <div class="atlas-cluster__head">
+            <div>
+              <span class="atlas-cluster__zone">Wilayah III • Jangka Panjang</span>
+              <h2 id="wilayah-3" class="atlas-cluster__title">Memahami Hambatan &amp; Mempertahankan Hasil</h2>
+            </div>
+          </div>
+
+          <div class="atlas-nodes atlas-nodes--2">
+            <a class="atlas-node" href="./baca.html#bab-7">
+              <div class="atlas-node__top">
+                <span class="chapter-num">07</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Faktor Kegagalan Diet &amp; Kesalahan Umum</h3>
+              <p class="atlas-node__desc">Faktor biologis, perilaku, psikologis, kesalahan yang perlu dihindari, dan data pemeliharaan.</p>
+            </a>
+
+            <a class="atlas-node" href="./baca.html#bab-8">
+              <div class="atlas-node__top">
+                <span class="chapter-num">08</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Mempertahankan Hasil (Weight Loss Maintenance)</h3>
+              <p class="atlas-node__desc">Mengapa berat bisa naik kembali, strategi pemeliharaan, dan cara menghadapi kemunduran.</p>
+            </a>
+          </div>
+        </section>
+
+        <div class="atlas-connector" aria-hidden="true">
+          <svg width="24" height="36" viewBox="0 0 24 36">
+            <line x1="12" y1="0" x2="12" y2="28" stroke="#687267" stroke-width="1.5" stroke-dasharray="4 4" />
+            <circle cx="12" cy="30" r="4" fill="#D7A66B" stroke="#294333" stroke-width="1.5" />
+          </svg>
+        </div>
+
+        <!-- Wilayah 4: Panduan Harian & Rangkuman -->
+        <section class="atlas-cluster" aria-labelledby="wilayah-4">
+          <div class="atlas-cluster__head">
+            <div>
+              <span class="atlas-cluster__zone">Wilayah IV • Praktik &amp; Penutup</span>
+              <h2 id="wilayah-4" class="atlas-cluster__title">Meal Planning, Klarifikasi Mitos &amp; Rangkuman</h2>
+            </div>
+          </div>
+
+          <div class="atlas-nodes atlas-nodes--3">
+            <a class="atlas-node" href="./baca.html#bab-9">
+              <div class="atlas-node__top">
+                <span class="chapter-num">09</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Meal Planning &amp; Membaca Label Gizi</h3>
+              <p class="atlas-node__desc">Langkah menyusun meal plan sederhana, contoh 7 hari, dan cara membaca label informasi nilai gizi.</p>
+            </a>
+
+            <a class="atlas-node" href="./baca.html#bab-10">
+              <div class="atlas-node__top">
+                <span class="chapter-num">10</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Mitos vs Fakta</h3>
+              <p class="atlas-node__desc">Perbandingan tujuh mitos populer dan faktanya seputar nasi, sarapan, lemak, jus, dan kecepatan diet.</p>
+            </a>
+
+            <a class="atlas-node" href="./baca.html#bab-11">
+              <div class="atlas-node__top">
+                <span class="chapter-num">11</span>
+                <span class="atlas-node__arrow" aria-hidden="true">Baca &rarr;</span>
+              </div>
+              <h3 class="atlas-node__title">Rangkuman &amp; Rekomendasi</h3>
+              <p class="atlas-node__desc">Inti materi, kapan harus berkonsultasi ke tenaga kesehatan, rekomendasi sumber, dan daftar pustaka.</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <div class="site-footer__brand">ATLAS SEHAT</div>
+        <p class="site-footer__note">
+          Materi ini bersifat edukasi umum untuk orang dewasa sehat. Tidak menggantikan saran dokter atau ahli gizi.
+        </p>
+      </div>
+      <nav aria-label="Navigasi footer">
+        <ul class="site-footer__links">
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="./jelajahi.html">Jelajahi Atlas</a></li>
+          <li><a href="./baca.html">Ruang Baca</a></li>
+          <li><a href="./infografik.html">Infografik</a></li>
+          <li><a href="./progres.html">Progres</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/chapters-data.js"></script>
+  <script src="../js/navigation.js"></script>
+</body>
+</html>
